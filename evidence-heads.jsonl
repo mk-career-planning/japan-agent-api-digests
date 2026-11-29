@@ -16,3 +16,4 @@
 {"date_jst":"2026-11-27","source_id":"edinet","schema":"jp-evidence/v0","entries":92485,"head":"2ccd00b8f6c97e6a1441d725c893817d8511767bdc4c9f6fa722da99fb34e246","prev_sha256":"6ddc19d3ad46cc6b51e11e4f6ec054c6599ab147103b92c16d6cd5de778a034a"}
 {"date_jst":"2026-11-28","source_id":"edinet","schema":"jp-evidence/v0","entries":93814,"head":"a9e4bd527f6111e1e73f5d3a79a5ee5cdac1634bd070d36a6f81b2fb94133f9d","prev_sha256":"437144f2ee582b8ba713af2ff028dc1e0490d7b9b7148f0359bb0507a999f839"}
 {"date_jst":"2026-11-29","source_id":"edinet","schema":"jp-evidence/v0","entries":94852,"head":"9d73fac98ee13a878da830a3987eada9b9bc553f10d75a15212b4452703f26ad","prev_sha256":"de004b89817b720d305867dba91653b2ced26988d94cb167326511b692a35b20"}
+{"date_jst":"2026-11-30","source_id":"edinet","schema":"jp-evidence/v0","entries":96183,"head":"290d1b1605a0e2438ca12f182022af80afa78a90cbac04585efc34968384b2f8","prev_sha256":"d48c83678a557da76b74e527224e6cbcf2a1945e17fd43f629743a41eaffdee6"}
